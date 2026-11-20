@@ -16,13 +16,13 @@
   },
   {
     "path": "DELIVERY.md",
-    "sha256": "d5c3c7777a1546c0c970fb155df9dc762a2462eba75b82301912d58d57c20dbb",
-    "bytes": 4185
+    "sha256": "fe3e5440851d6f901bc3f369eb7445360ea0a860e2a15e943e8ae7d15548f205",
+    "bytes": 4519
   },
   {
     "path": "DEPLOYMENT.md",
-    "sha256": "837d89be4a59e4de83f696a71202a8843dacb23941dd8e4793adaba8fb6d1a6c",
-    "bytes": 1832
+    "sha256": "6ee21eb6ce754d5456a456b5b323dc820e5874f0655cc0920fc31a8040bdac00",
+    "bytes": 2236
   },
   {
     "path": "DESIGN.md",
@@ -51,8 +51,8 @@
   },
   {
     "path": "README.md",
-    "sha256": "b90e7fe0e3a1032014c643af75db7b865cadb54d973109ed68b109e2118a0b5e",
-    "bytes": 3510
+    "sha256": "f80751266afe4ca47ef95a4c70958b31e46785b227767c08f76982439fc0d9b0",
+    "bytes": 3537
   },
   {
     "path": "app/__init__.py",
@@ -103,6 +103,11 @@
     "path": "requirements.txt",
     "sha256": "18fb57c0417cd0ba9a9010f0a0e523c9ec2cf20f9cfc617e9f1b2f1ab214689d",
     "bytes": 172
+  },
+  {
+    "path": "results/access.json",
+    "sha256": "061dcbdebc1ca8e085a2d5cce22678f78447aa0edbd3554e1a9a1e2f6d772492",
+    "bytes": 1071
   },
   {
     "path": "results/code-contract.json",

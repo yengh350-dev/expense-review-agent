@@ -57,4 +57,6 @@ node --test tests/frontend.test.cjs # 复查发布所用的前端源码行为
 
 可直接运行的验证脚本：scripts/build_static.py 与 tests/frontend.test.cjs；部署成功以 Sites 返回的 succeeded 状态和实际 URL 为证据，访问边界与仓库状态见 DEPLOYMENT.md。
 
-最可能的问题：静态站点没有 FastAPI API，必须主动进入浏览器合成演示；本地接口登录只能在本地服务页面使用。GitHub 仓库和演示站点均为私有，其他账号无法直接访问；不得将这一访问边界误当成接口故障。
+最可能的问题：静态站点没有 FastAPI API，必须主动进入浏览器合成演示；本地接口登录只能在本地服务页面使用。演示站点已开放匿名访问，仅展示合成数据；GitHub 源码仓库仍为私有，源码访问需要授权账号。
+
+访问调整（2026-11-20）：演示站点权限由仅本人访问改为 public；使用不携带 Cookie 或 Authorization 的全新 HTTP 客户端验证首页、app.js、styles.css，三个资源均为 HTTP 200 且无重定向，证据见 results/access.json。应用代码和发布资产没有变化，无需重跑业务回归。

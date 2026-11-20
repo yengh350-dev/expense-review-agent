@@ -4,7 +4,7 @@
 
 **线上仅部署浏览器合成演示前端；FastAPI 后端本地运行。** 所有结果均不审批、不付款、不写 ERP，知识解释使用规则模板，未调用大模型。
 
-已发布私有演示：[报销审核协作智能体](https://expense-review-agent-yengh350.yengh350.chatgpt.site)，平台返回 succeeded。选择“进入浏览器合成演示”即可体验，实际部署证据见 results/deployment.json。
+已发布公开演示（无需 ChatGPT 登录）：[报销审核协作智能体](https://expense-review-agent-yengh350.yengh350.chatgpt.site)，平台返回 succeeded。选择“进入浏览器合成演示”即可体验，实际部署证据见 results/deployment.json。
 
 GitHub 私有归档：[yengh350-dev/expense-review-agent](https://github.com/yengh350-dev/expense-review-agent)，包含完整源码、项目提示词、分阶段交付说明和验证记录。
 
